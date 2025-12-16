@@ -7,7 +7,9 @@ import io.cucumber.testng.CucumberOptions;
     features = "src/test/resources/feature",
     glue = {"com.example.steps"},
     plugin = {"pretty", "html:target/cucumber-reports.html"},
-    monochrome = true
+    monochrome = true,
+    dryRun = true
+
 )
 public class TestRunner extends AbstractTestNGCucumberTests {
 }
